@@ -1,6 +1,6 @@
-# TorFit: Datenschutzerklärung
+# TorFit: Datenschutzerklärung und Impressum
 
-Dieses Repository hostet die öffentliche Datenschutzerklärung der Android-App **TorFit – Tor-Maße & Federn** von Zeratas. Es enthält ausschließlich die Datenschutzseite, nicht den Quellcode der App.
+Dieses Repository hostet die öffentliche Datenschutzerklärung und das Impressum der Android-App **TorFit – Tor-Maße & Federn** von Zeratas. Es enthält ausschließlich die Informationsseite, nicht den Quellcode der App.
 
 **Datenschutzseite:** [https://zeratass.github.io/torfit-privacy/](https://zeratass.github.io/torfit-privacy/)  
 **Paketname:** `at.zeratas.torfit`  
@@ -15,6 +15,7 @@ Dieses Repository hostet die öffentliche Datenschutzerklärung der Android-App 
 - Diagnoseberichte, Supportanfragen und Anfragen zur Aufnahme in die Firmenliste werden nicht automatisch übertragen.
 - Käufe und freiwillige Spenden werden über Google Play abgewickelt. TorFit erhält keine Karten-, Bankkonto- oder sonstigen Zahlungsdaten.
 - Für die Firmenaktivierung und -verlängerung erstellt TorFit auf Anforderung eine E-Mail mit Firmenname, UID und technischem Anfragecode. Diese Daten werden erst übertragen, wenn der Nutzer die vorbereitete E-Mail selbst versendet.
+- Die Informationsseite selbst wird über GitHub Pages bereitgestellt. GitHub speichert dabei die Besucher-IP-Adresse aus Sicherheitsgründen und verarbeitet weitere technische Nutzungsdaten in eigener Verantwortung.
 
 Die vollständige Erklärung beschreibt außerdem die lokal gespeicherten Daten, Kamera- und Fotonutzung, Projekt- und Profildaten, Google-Play-Käufe, Firmenlizenzen, Exporte, Support, Speicherdauer, Datensicherheit, Betroffenenrechte und Aktualisierungen der Datenschutzerklärung.
 
@@ -22,21 +23,22 @@ Die vollständige Erklärung beschreibt außerdem die lokal gespeicherten Daten,
 
 Die veröffentlichte Seite enthält eine sichtbare Sprachnavigation für **Deutsch** und **Englisch**. Beide vollständigen Sprachfassungen bleiben auch ohne JavaScript lesbar.
 
-## Verantwortlicher und Kontakt
+## Impressum, Verantwortlicher und Kontakt
 
 **Michael Hoppel**  
 Satzergraben 9  
 2193 Wilfersdorf  
 Österreich  
-E-Mail: [support@zeratas.at](mailto:support@zeratas.at)
+E-Mail: [support@zeratas.at](mailto:support@zeratas.at)  
+Telefon: [0699 14848337](tel:+4369914848337)
 
 Während des geschlossenen Tests dient diese Adresse auch für Lizenzaktivierung und -verlängerung.
 
 ---
 
-# TorFit: Privacy Policy
+# TorFit: Privacy Policy and Legal Notice
 
-This repository hosts the public privacy policy for the Android app **TorFit – Door Measurements & Springs** by Zeratas. It contains only the privacy page, not the app's source code.
+This repository hosts the public privacy policy and legal notice for the Android app **TorFit – Door Measurements & Springs** by Zeratas. It contains only the information page, not the app's source code.
 
 **Privacy page:** [https://zeratass.github.io/torfit-privacy/](https://zeratass.github.io/torfit-privacy/)  
 **Package name:** `at.zeratas.torfit`  
@@ -51,6 +53,7 @@ This repository hosts the public privacy policy for the Android app **TorFit –
 - Diagnostic reports, support requests and requests for inclusion in the company list are never transmitted automatically.
 - Purchases and voluntary donations are processed through Google Play. TorFit receives no card, bank account or other payment details.
 - For company activation and renewal, TorFit prepares an email containing the company name, UID and technical request code. This information is transmitted only when the user explicitly sends the prepared email.
+- This information page itself is provided through GitHub Pages. GitHub stores the visitor's IP address for security purposes and processes further technical usage data under its own responsibility.
 
 The full policy also explains locally stored data, camera and photo use, project and profile data, Google Play purchases, company licences, exports, support, retention, data security, data-subject rights and updates to this privacy policy.
 
@@ -58,12 +61,13 @@ The full policy also explains locally stored data, camera and photo use, project
 
 The published page provides visible language navigation for **German** and **English**. Both complete language versions remain readable without JavaScript.
 
-## Controller and contact
+## Legal Notice, Controller and Contact
 
 **Michael Hoppel**  
 Satzergraben 9  
 2193 Wilfersdorf  
 Austria  
-Email: [support@zeratas.at](mailto:support@zeratas.at)
+Email: [support@zeratas.at](mailto:support@zeratas.at)  
+Phone: [0699 14848337](tel:+4369914848337)
 
 During closed testing, this address is also used for licence activation and renewal.
